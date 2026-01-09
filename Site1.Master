@@ -1,0 +1,50 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="NakliyemVar.Site1" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NakliyemVar</title>
+    <link rel="stylesheet" href="Css/Masterpage.css">
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <div class="page">
+        <header tabindex="0">NakliyemVar</header>
+        <div id="nav-container">
+            <div class="bg"></div>
+            <div class="button" tabindex="0">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </div>
+            <div id="nav-content" tabindex="0">
+                <asp:Image ID="userPhoto" runat="server" CssClass="user-photo" Style="border-radius: 75px; width: 150px; height: 150px" />
+                <br />
+                <br />
+                <asp:Label ID="userNameLabel" runat="server"></asp:Label>
+                <br />
+                <br />
+                <ul>
+                    <li><a href="Ilanlar.aspx" onclick="changeHeader('İlanlar')">İlanlar</a></li>
+                    <li><a href="Ayarlar.aspx" onclick="changeHeader(Ayarlar')">Ayarlar</a></li>
+                    <li id="logoutButton" class="logout"><a href="Login.aspx">Çıkış Yap</a></li>
+                </ul>
+            </div>
+        </div>
+        <main>
+            <div class="content">
+                <form id="form1" runat="server">
+                    <div>
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+

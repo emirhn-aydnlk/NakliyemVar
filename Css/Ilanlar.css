@@ -1,0 +1,16 @@
+﻿body {
+}
+
+.Button {
+    background-color: #4fea36;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.ilanGrid td, .ilanGrid th {
+    padding: 15px 25px;
+}
